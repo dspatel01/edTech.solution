@@ -6,7 +6,7 @@ import { Mail, Phone, MapPin, Facebook, Instagram, Twitter } from "lucide-react"
 
 export default function Footer() {
   return (
-    <footer className="relative mt-24 bg-gradient-to-br from-indigo-700 via-purple-700 to-indigo-900 text-gray-200 overflow-hidden">
+    <footer className="relative mt-24 bg-linear-to-br from-indigo-700 via-purple-700 to-indigo-900 text-gray-200 overflow-hidden">
 
       {/* Background Glow */}
       <div className="absolute -top-24 -left-24 w-96 h-96 bg-indigo-500 opacity-20 blur-3xl rounded-full"></div>

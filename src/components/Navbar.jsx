@@ -20,13 +20,13 @@ export default function Navbar() {
 
   return (
     <header className="fixed top-10 w-full z-40 bg-white/80 backdrop-blur-xl border-b border-gray-200 shadow-sm">
-      <div className="max-w-7xl mx-auto flex justify-between items-center px-6 h-16">
+      <div className="max-w-7xl mx-auto flex justify-between items-center px-6 h-20">
         {/* Logo */}
         <Link
           href="/"
           className="text-2xl font-extrabold bg-linear-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent"
         >
-          CampusConnect
+          <img src="/assets/logo.jpeg" className="w-20" alt="" />
         </Link>
 
         {/* Desktop Menu */}

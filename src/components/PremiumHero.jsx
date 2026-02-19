@@ -61,8 +61,7 @@ export default function PremiumHero() {
             <span className="text-blue-600">
               <Typewriter
                 words={[
-                  "Engineering Colleges",
-                  "Medical Institutes",
+             
                   "MBA Universities",
                   "Top Schools",
                 ]}
@@ -82,7 +81,7 @@ export default function PremiumHero() {
             transition={{ delay: 0.4 }}
             className="mt-6 text-lg text-gray-600 max-w-xl"
           >
-            Compare institutions, explore facilities, and make confident academic decisions.
+            A unit of Etymology Edtech Solutions Pvt. Ltd.
           </motion.p>
 
           <motion.div
@@ -108,8 +107,8 @@ export default function PremiumHero() {
             className="mt-12 grid grid-cols-3 gap-6"
           >
             <Stat value={250} label="Colleges" />
-            <Stat value={1200} label="Courses" />
-            <Stat value={15000} label="Students Guided" />
+            <Stat value={4} label="years " />
+            <Stat value={1000} label="Admissions" />
           </motion.div>
         </div>
 
